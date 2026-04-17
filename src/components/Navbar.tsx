@@ -57,13 +57,13 @@ export default function Navbar({ isAdmin }: NavbarProps) {
         scrolled || location.pathname !== "/" ? "bg-brand-dark/95 backdrop-blur-md" : "bg-brand-dark"
       }`}
     >
-      <div className="max-w-7xl w-full mx-auto px-10 flex justify-between items-center">
+      <div className="max-w-7xl w-full mx-auto px-4 md:px-10 flex justify-between items-center">
         {/* Logo */}
         <Link to="/" className="flex flex-col">
-          <span className="font-serif text-[22px] font-bold text-white leading-tight">
+          <span className="font-serif text-[18px] md:text-[22px] font-bold text-white leading-tight">
             ASHOK ENTERPRISES
           </span>
-          <span className="text-[10px] uppercase tracking-[2px] text-brand-light-green font-medium">
+          <span className="text-[9px] md:text-[10px] uppercase tracking-[1px] md:tracking-[2px] text-brand-light-green font-medium">
             Real Estate Consultant
           </span>
         </Link>

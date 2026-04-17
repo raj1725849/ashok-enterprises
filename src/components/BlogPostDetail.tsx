@@ -52,34 +52,34 @@ export default function BlogPostDetail({ posts }: BlogPostDetailProps) {
 
         {/* Header */}
         <header className="mb-12">
-          <div className="flex items-center gap-6 text-[11px] text-brand-medium uppercase tracking-widest font-bold mb-6">
+          <div className="flex flex-wrap items-center gap-4 md:gap-6 text-[10px] md:text-[11px] text-brand-medium uppercase tracking-widest font-bold mb-6">
             <div className="flex items-center gap-2">
-              <Calendar size={14} className="text-brand-light-green" />
+              <Calendar size={13} className="text-brand-light-green" />
               {new Date(post.publishedAt).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })}
             </div>
             <div className="flex items-center gap-2">
-              <User size={14} className="text-brand-light-green" />
+              <User size={13} className="text-brand-light-green" />
               Ashok Enterprises
             </div>
             <div className="flex items-center gap-2">
-              <Clock size={14} className="text-brand-light-green" />
+              <Clock size={13} className="text-brand-light-green" />
               5 Min Read
             </div>
           </div>
 
-          <h1 className="font-serif text-4xl md:text-6xl text-brand-off-white leading-tight mb-8">
+          <h1 className="font-serif text-[32px] md:text-[46px] lg:text-6xl text-brand-off-white leading-tight mb-8">
             {post.title}
           </h1>
 
           <div className="w-20 h-1 bg-brand-light-green mb-8"></div>
           
-          <p className="text-xl text-brand-light-green/80 leading-relaxed italic border-l-4 border-brand-medium pl-6 py-2">
+          <p className="text-lg md:text-xl text-brand-light-green/80 leading-relaxed italic border-l-4 border-brand-medium pl-6 py-2">
             {post.metaDescription}
           </p>
         </header>
 
         {/* Hero Image */}
-        <div className="relative h-[400px] md:h-[500px] rounded-brand overflow-hidden mb-16 shadow-2xl">
+        <div className="relative h-[250px] sm:h-[350px] md:h-[500px] rounded-brand overflow-hidden mb-16 shadow-2xl">
           <img 
             src={post.coverImage} 
             alt={post.title} 
@@ -90,21 +90,21 @@ export default function BlogPostDetail({ posts }: BlogPostDetailProps) {
 
         {/* Article Body */}
         <article className="prose prose-invert prose-brand max-w-none">
-          <div className="markdown-body text-brand-off-white/90 leading-[1.8] text-lg space-y-8">
+          <div className="markdown-body text-brand-off-white/90 leading-[1.8] text-base md:text-lg space-y-8 overflow-hidden">
             <ReactMarkdown>{post.content}</ReactMarkdown>
           </div>
         </article>
 
         {/* Footer */}
         <footer className="mt-20 pt-12 border-t border-brand-medium/20">
-          <div className="bg-brand-dark p-10 rounded-brand flex flex-col md:flex-row items-center gap-8 justify-between">
+          <div className="bg-brand-dark p-8 md:p-10 rounded-brand flex flex-col md:flex-row items-center gap-8 justify-between text-center md:text-left">
             <div>
               <h4 className="font-serif text-2xl text-brand-off-white mb-2">Interested in these updates?</h4>
               <p className="text-brand-medium text-sm capitalize">Stay informed with the latest real estate trends in Bengaluru.</p>
             </div>
             <Link 
               to="/" 
-              className="bg-brand-light-green text-brand-darkest px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:brightness-110 transition-all"
+              className="w-full md:w-auto bg-brand-light-green text-brand-darkest px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:brightness-110 transition-all text-center"
             >
               Contact Consultant
             </Link>

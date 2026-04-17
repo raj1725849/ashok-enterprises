@@ -44,11 +44,11 @@ export default function Reviews() {
           </div>
         </div>
 
-        <div className="flex gap-6 overflow-x-auto pb-12 snap-x no-scrollbar md:grid md:grid-cols-3 md:overflow-visible">
+        <div className="flex gap-4 md:gap-6 overflow-x-auto pb-8 snap-x no-scrollbar md:grid md:grid-cols-3 md:overflow-visible">
           {reviews.map((review, index) => (
             <div 
               key={index}
-              className="min-w-[300px] bg-brand-dark border border-brand-medium/30 p-8 rounded-brand snap-start flex flex-col justify-between"
+              className="min-w-[280px] sm:min-w-[320px] md:min-w-0 bg-brand-dark border border-brand-medium/30 p-6 md:p-8 rounded-brand snap-start flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-1 text-brand-gold mb-6">

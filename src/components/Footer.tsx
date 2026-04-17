@@ -55,17 +55,17 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="bg-brand-darkest h-12 flex items-center justify-between px-10 border-t border-brand-medium/20 text-center">
+      <div className="bg-brand-darkest min-h-12 flex flex-col md:flex-row items-center justify-center md:justify-between px-6 md:px-10 border-t border-brand-medium/20 text-center gap-4 md:gap-0 py-8 md:py-0">
         <button 
           onClick={() => window.dispatchEvent(new CustomEvent('open-admin-login'))}
-          className="text-[11px] text-brand-medium hover:text-brand-light-green transition-colors cursor-pointer"
+          className="text-[11px] text-brand-medium hover:text-brand-light-green transition-colors cursor-pointer order-2 md:order-1"
         >
           Admin
         </button>
-        <p className="text-[11px] text-brand-medium uppercase tracking-[2px]">
+        <p className="text-[10px] md:text-[11px] text-brand-medium uppercase tracking-[1px] md:tracking-[2px] order-1 md:order-2 leading-relaxed">
           © {currentYear} Ashok Enterprises. All Rights Reserved. | Electronic City, Bengaluru
         </p>
-        <div className="w-10 md:hidden"></div> {/* Spacer for symmetry on mobile if needed */}
+        <div className="w-10 hidden md:block md:order-3"></div>
       </div>
     </footer>
   );
